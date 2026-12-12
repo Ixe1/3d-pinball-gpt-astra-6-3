@@ -1,0 +1,25 @@
+Original game illustrations generated with the built-in image_gen tool
+
+public/art/ocean.png
+
+Use case: stylized-concept. Asset type: full-bleed widescreen 16:9 cinematic deep-sea environment background wallpaper for an original premium AAA arcade game, 2048 x 1152. No gameplay, text or interface.
+
+Scene: Immersed far beneath an open ocean, looking level into enormous depth, cinematic photorealistic painterly matte painting. The distant rippling water surface is barely visible along the top edge. Delicate shafts of blue-turquoise sunlight fan diagonally down through deep blue water and fade to dark rich midnight navy in the lower half and edges. A few tiny glinting suspended particles, sparse bubbles. Dim blue light catches silhouetted outcrops and intricate sea fans and muted blue corals along the very bottom corners only. Dark foreground and a deep open abyss.
+
+Essential asymmetrical composition: one beautiful, clearly recognizable GREAT WHITE SHARK in perfect side profile swimming to the RIGHT, its entire silhouette from tail to nose fits inside the LEFTMOST 24% of the frame, positioned 59% down from the top of the canvas. Strong streamlined great white shape, prominent dorsal fin, natural tail and pectoral fins. Mostly dark silhouette, delicate pale blue rim of light across the back, backlit by blue haze. In the RIGHTMOST 22% at lower middle depth a small school of silhouetted fish swims diagonally. The entire middle 50% of frame is ONLY open deep water and light shafts. Upper left and upper right have generous quiet, dark negative space.
+
+Mood: submerged, mysterious, cinematic, lushly saturated deep ocean cobalt blue and midnight navy throughout, subtle turquoise light, luminous atmospheric depth and diving adventure, uncluttered. No land, sky, humans, divers, machinery, game objects, UI, logos, typography, borders or watermarks.
+
+Final edit
+
+Precise object edit of this 16:9 ocean game background. Change only the size of the one great white shark on the left. Scale it down proportionally to 75% of its current size, preserving its blue rim lighting, side-on profile, proportions and detail. Keep its tail the same distance from the left edge, so the tip of its nose moves LEFT and ends at 21% of the full width. Keep the rest of the image exactly the same, with the surface light shafts, open water, fish and coral unchanged. Absolutely no text or graphics.
+
+public/art/shark.png
+
+Use case: illustration-story
+Asset type: a square, 1:1, full-bleed, flat printed artwork texture for an original pinball playfield.
+Create a finely detailed classic airbrushed silk-screen retro arcade pinball PLAYFIELD PRINT ILLUSTRATION of a dramatic GREAT WHITE SHARK head and jaws surging up through violently foaming turbulent water at camera. Huge open roaring mouth, formidable sparkling long triangular teeth, dark crimson-orange throat, menacing eye, 3/4 view with snout angled slightly to upper right. Intense lively hand-inked dark outlines, painted teal and cobalt blue glossy highlights, ivory-white teeth, dark blue water, vibrant turquoise and white sea spray, hints of orange reflected light, touches of halftone texture and splashy comic speed lines. High-end vintage American pinball machine illustration, bold, beautiful and fierce, detailed collectible art. Shark fills the middle 64% width of frame, centered. Surround with a dynamic circular vortex of blue water and little bubbles that fade out to very dark deep navy water at all four edges, so art can blend into background. No people, NO WORDS or letters, no logo, no graphic borders, no pinball hardware, no 3D mockup.
+
+public/art/logo.png
+
+Use case: logo-brand. Asset type: a single original arcade title wordmark to place on a very dark underwater game interface. Wide landscape 3:1 aspect ratio, transparent PNG background, isolated lettering filling the width with just a small clean margin on all sides. Exact text "RIPTIDE" (R I P T I D E) in all caps, on one line, very readable bold pure white hand-painted dry brush strokes slanting dynamically forward to right, compact muscular energetic surf typography, baseline sweeping slightly upwards, tightly kerned custom capitals with slightly oversized first R and dramatic brush swashes, expressive thick and thin strokes, some fine dry brush edges and sparse ink speckle. A single punchy vivid bright vermilion-orange curved brush stroke underline tapering towards right. Pure flat white lettering and orange underline on transparent. Maximum clarity at smaller size. World class action sports branding. No bevel, gradient, glow, shadows, extrusion, no additional text or symbols, NO frame, no objects, NO mockup or background. Entire logo and underline visible with nothing cropped.
